@@ -2,6 +2,8 @@
 
 A calm, fast typing test with a Zen coffee-shop feel. Type in English or Bengali, and get your live speed and accuracy as you go.
 
+![ZenType — typing test in English](zentype-main.png)
+
 ## Technologies
 
 React 19 · TypeScript · Vite · lucide-react
